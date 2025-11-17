@@ -1,0 +1,20 @@
+Package: custom-apt-pack
+Version: 1.0.0
+Section: admin
+Priority: optional
+Architecture: all
+Depends: apt (>= 1.0), snapd
+Maintainer: Md Ahmad
+Homepage: https://github.com/md-ahmad/custom-apt-pack
+Description: Professional CLI tool for automated APT and Snap package management
+  A comprehensive command-line utility that automates system package updates
+  including APT package management and Snap package refreshing. Features
+  professional logging, modular design, and robust error handling.
+  .
+  Key features:
+    - Automated APT package updates and cleanup
+    - Snap package management and refresh
+    - Professional logging with color output
+    - Modular and extensible architecture
+    - Comprehensive error handling
+    - Shell completion support

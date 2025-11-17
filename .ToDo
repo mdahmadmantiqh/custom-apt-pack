@@ -1,0 +1,17 @@
+sudo
+✔ Help on wrong options/arguments
+tab-completion
+option suggestions
+flag suggestions
+dynamic completions
+man file
+.gitignore
+Update all the files(LICENSE, README.md, ...)
+Publishing/Distributing Debian Package(Repo)
+Optimize the scripts, avoid duplications
+Create a single modular artifact to handle feature/module registration
+Improve loggers
+Fix errors
+Handle more conditions to improve performance
+Adding remaining shell scripts(clear, wifi-connections, aliases, cb, ...)
+CI/CD

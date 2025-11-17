@@ -1,0 +1,82 @@
+# ==============================================================================
+# usr/share/man/man1/custom-apt-pack.1
+# ==============================================================================
+.TH CUSTOM-APT-PACK 1 "November 2024" "custom-apt-pack 1.0.0" "User Commands"
+.SH NAME
+custom-apt-pack \- Professional CLI tool for automated APT and Snap package management
+.SH SYNOPSIS
+.B custom-apt-pack
+[\fICOMMAND\fR] [\fIOPTIONS\fR]
+.SH DESCRIPTION
+.B custom-apt-pack
+is a comprehensive command-line utility that automates system package updates including APT package management and Snap package refreshing. It features professional logging, modular design, and robust error handling.
+.SH COMMANDS
+.TP
+.BR update ", " up
+Update system packages (both APT and Snap)
+.TP
+.BR help ", " \-h ", " \-\-help
+Show help message
+.TP
+.BR version ", " \-v ", " \-\-version
+Show version information
+.SH UPDATE OPTIONS
+.TP
+.B \-\-no-snap
+Skip snap package updates
+.TP
+.B \-\-dry-run
+Show what would be updated without making actual changes
+.TP
+.B \-\-quiet
+Minimize output, show only errors
+.TP
+.B \-\-verbose
+Show detailed output with debug information
+.SH ENVIRONMENT VARIABLES
+.TP
+.B LOG_LEVEL
+Set logging level: DEBUG, INFO, WARN, ERROR (default: INFO)
+.TP
+.B ENABLE_TIMESTAMPS
+Enable or disable timestamps in logs: true, false (default: true)
+.SH EXAMPLES
+.TP
+Update all packages:
+.B custom-apt-pack update
+.TP
+Update only APT packages, skip snap:
+.B custom-apt-pack update \-\-no-snap
+.TP
+Preview what would be updated:
+.B custom-apt-pack update \-\-dry-run
+.TP
+Verbose update with debug info:
+.B LOG_LEVEL=DEBUG custom-apt-pack update \-\-verbose
+.SH FILES
+.TP
+.I /usr/bin/custom-apt-pack
+Main executable
+.TP
+.I /usr/share/custom-apt-pack/
+Application files and modules
+.TP
+.I /usr/share/bash-completion/completions/custom-apt-pack
+Bash completion script
+.SH EXIT STATUS
+.TP
+.B 0
+Success
+.TP
+.B 1
+General error or invalid command
+.SH AUTHOR
+Md Ahmad
+.SH BUGS
+Report bugs at: https://github.com/md-ahmad/custom-apt-pack/issues
+.SH SEE ALSO
+.BR apt (8),
+.BR apt-get (8),
+.BR snap (8)
+.SH COPYRIGHT
+Copyright © 2024 Md Ahmad. Licensed under the MIT License.

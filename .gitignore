@@ -1,0 +1,35 @@
+# ==============================================================================
+# .gitignore
+# ==============================================================================
+
+# Build artifacts
+*.deb
+*.buildinfo
+*.changes
+
+# Backup files
+*~
+*.swp
+*.swo
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+.tmp
+
+# Personal notes
+TODO.md
+notes.txt

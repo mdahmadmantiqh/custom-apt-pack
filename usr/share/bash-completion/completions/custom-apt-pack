@@ -1,0 +1,31 @@
+# ==============================================================================
+# usr/share/bash-completion/completions/custom-apt-pack
+# ==============================================================================
+
+# Bash completion for custom-apt-pack
+_custom_apt_pack() {
+    local cur prev opts
+    COMPREPLY=()
+    cur="${COMP_WORDS[COMP_CWORD]}"
+    prev="${COMP_WORDS[COMP_CWORD-1]}"
+    
+    # Main commands
+    local commands="update up help version"
+    
+    # Options for update command
+    local update_opts="--no-snap --dry-run --quiet --verbose --help"
+    
+    # Complete commands
+    if [[ ${COMP_CWORD} -eq 1 ]]; then
+        COMPREPLY=( $(compgen -W "${commands}" -- ${cur}) )
+        return 0
+    fi
+    
+    # Complete options for update command
+    if [[ "${COMP_WORDS[1]}" == "update" ]] || [[ "${COMP_WORDS[1]}" == "up" ]]; then
+        COMPREPLY=( $(compgen -W "${update_opts}" -- ${cur}) )
+        return 0
+    fi
+}
+
+complete -F _custom_apt_pack custom-apt-pack
